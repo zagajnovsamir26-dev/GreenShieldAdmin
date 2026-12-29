@@ -1,0 +1,15 @@
+﻿name: GreenShieldAdmin
+version: 1.2.0
+main: ru.greenshield.admin.GreenShieldAdmin
+api-version: '1.21'
+authors: [Green Shield]
+description: Русское админ-меню (/admin menu) — игроки, наказания (кик, бан, мут), разбан и размут, логи CoreProtect, режимы игры, время, погода
+commands:
+  admin:
+    description: Открыть русское админ-меню
+    usage: /admin menu
+    permission: gsadmin.admin
+permissions:
+  gsadmin.admin:
+    description: Доступ к русскому админ-меню
+    default: op
